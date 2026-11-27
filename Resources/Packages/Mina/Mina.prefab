@@ -296,7 +296,7 @@ use numeric depth: false
 											-i:3896553607365037680
 										-o:rig
 											-v:id
-												-s:Mina/Mina.rig
+												-s:Packages/Mina/Mina.rig
 							-k:i
 								-o:d
 									-v:type
@@ -308,7 +308,7 @@ use numeric depth: false
 											-v:entityId
 												-i:3896553607365037680
 										-v:graph
-											-s:AnimationsCollection/Humanoid/Locomotion.animator
+											-s:Packages/Animations Collection/Humanoid/Locomotion.animator
 							-k:i
 								-o:d
 									-v:type
@@ -3873,12 +3873,12 @@ use numeric depth: false
 																										-v:type
 																											-s:Sampler2D
 																										-v:value
-																											-s:Mina/Textures/T_BODY_F_BaseColor_Uncensored.PNG
+																											-s:Packages/Mina/Textures/T_BODY_F_BaseColor_Uncensored.PNG
 																		-o:skeleton
 																			-v:entityId
 																				-i:3896553607365037680
 																		-v:meshPath
-																			-s:Mina/Mesh/SK_MINA_CASUAL_01_with_bones_in_skirt.FBX
+																			-s:Packages/Mina/Mesh/SK_MINA_CASUAL_01_with_bones_in_skirt.FBX
 															-k:i
 																-o:d
 																	-v:type
@@ -3912,12 +3912,12 @@ use numeric depth: false
 																										-v:type
 																											-s:Sampler2D
 																										-v:value
-																											-s:Mina/Textures/T_BODY_F_BaseColor_Uncensored.PNG
+																											-s:Packages/Mina/Textures/T_BODY_F_BaseColor_Uncensored.PNG
 																		-o:skeleton
 																			-v:entityId
 																				-i:3896553607365037680
 																		-v:meshPath
-																			-s:Mina/Mesh/SK_MINA_PERFORMANCE_01_with_bones_in_skirt.FBX
+																			-s:Packages/Mina/Mesh/SK_MINA_PERFORMANCE_01_with_bones_in_skirt.FBX
 																		-o:bounds
 																			-o:min
 																				-v:x
@@ -3968,12 +3968,12 @@ use numeric depth: false
 																										-v:type
 																											-s:Sampler2D
 																										-v:value
-																											-s:Mina/Textures/T_MINA_LINGERIE_BaseColor_Green.PNG
+																											-s:Packages/Mina/Textures/T_MINA_LINGERIE_BaseColor_Green.PNG
 																		-o:skeleton
 																			-v:entityId
 																				-i:3896553607365037680
 																		-v:meshPath
-																			-s:Mina/Mesh/SK_MINA_CASUAL_01_with_bones_in_skirt.FBX
+																			-s:Packages/Mina/Mesh/SK_MINA_CASUAL_01_with_bones_in_skirt.FBX
 																		-v:meshId
 																			-i:2
 															-k:i
@@ -4016,7 +4016,7 @@ use numeric depth: false
 																			-v:entityId
 																				-i:3896553607365037680
 																		-v:meshPath
-																			-s:Mina/Mesh/SK_MINA_CASUAL_01_with_bones_in_skirt.FBX
+																			-s:Packages/Mina/Mesh/SK_MINA_CASUAL_01_with_bones_in_skirt.FBX
 																		-v:meshId
 																			-i:3
 															-k:i
@@ -4059,7 +4059,7 @@ use numeric depth: false
 																			-v:entityId
 																				-i:3896553607365037680
 																		-v:meshPath
-																			-s:Mina/Mesh/SK_MINA_CASUAL_01_with_bones_in_skirt.FBX
+																			-s:Packages/Mina/Mesh/SK_MINA_CASUAL_01_with_bones_in_skirt.FBX
 																		-v:meshId
 																			-i:5
 															-k:i
@@ -4097,12 +4097,12 @@ use numeric depth: false
 																										-v:type
 																											-s:Sampler2D
 																										-v:value
-																											-s:Mina/Textures/T_BODY_F_BaseColor_Uncensored.PNG
+																											-s:Packages/Mina/Textures/T_BODY_F_BaseColor_Uncensored.PNG
 																		-o:skeleton
 																			-v:entityId
 																				-i:3896553607365037680
 																		-v:meshPath
-																			-s:Mina/Mesh/SK_MINA_BODY_CASUAL_HIPS.FBX
+																			-s:Packages/Mina/Mesh/SK_MINA_BODY_CASUAL_HIPS.FBX
 															-k:i
 																-o:d
 																	-v:type
@@ -4143,12 +4143,12 @@ use numeric depth: false
 																										-v:type
 																											-s:Sampler2D
 																										-v:value
-																											-s:Mina/Textures/T_BODY_F_BaseColor_Uncensored.PNG
+																											-s:Packages/Mina/Textures/T_BODY_F_BaseColor_Uncensored.PNG
 																		-o:skeleton
 																			-v:entityId
 																				-i:3896553607365037680
 																		-v:meshPath
-																			-s:Mina/Mesh/SK_MINA_NUDE_Censored.FBX
+																			-s:Packages/Mina/Mesh/SK_MINA_NUDE_Censored.FBX
 																		-v:meshId
 																			-i:6
 															-k:i
@@ -4186,12 +4186,12 @@ use numeric depth: false
 																										-v:type
 																											-s:Sampler2D
 																										-v:value
-																											-s:Mina/Textures/T_BODY_F_BaseColor_Uncensored.PNG
+																											-s:Packages/Mina/Textures/T_BODY_F_BaseColor_Uncensored.PNG
 																		-o:skeleton
 																			-v:entityId
 																				-i:3896553607365037680
 																		-v:meshPath
-																			-s:Mina/Mesh/SK_MINA_BODY_CASUAL_HANDS.FBX
+																			-s:Packages/Mina/Mesh/SK_MINA_BODY_CASUAL_HANDS.FBX
 															-k:i
 																-o:d
 																	-v:type
@@ -4227,12 +4227,12 @@ use numeric depth: false
 																										-v:type
 																											-s:Sampler2D
 																										-v:value
-																											-s:Mina/Textures/T_BODY_F_BaseColor_Uncensored.PNG
+																											-s:Packages/Mina/Textures/T_BODY_F_BaseColor_Uncensored.PNG
 																		-o:skeleton
 																			-v:entityId
 																				-i:3896553607365037680
 																		-v:meshPath
-																			-s:Mina/Mesh/SK_MINA_BODY_CASUAL_LEGS.FBX
+																			-s:Packages/Mina/Mesh/SK_MINA_BODY_CASUAL_LEGS.FBX
 															-k:i
 																-o:d
 																	-v:type
@@ -4268,12 +4268,12 @@ use numeric depth: false
 																										-v:type
 																											-s:Sampler2D
 																										-v:value
-																											-s:Mina/Textures/T_BODY_F_BaseColor_Uncensored.PNG
+																											-s:Packages/Mina/Textures/T_BODY_F_BaseColor_Uncensored.PNG
 																		-o:skeleton
 																			-v:entityId
 																				-i:3896553607365037680
 																		-v:meshPath
-																			-s:Mina/Mesh/SK_MINA_BODY_CASUAL_LEGS_WITH_SHOES.FBX
+																			-s:Packages/Mina/Mesh/SK_MINA_BODY_CASUAL_LEGS_WITH_SHOES.FBX
 														-v:name
 															-s:SK_MINA_CASUAL_01_with_bones_in_skirt
 														-a:children
@@ -4348,7 +4348,7 @@ use numeric depth: false
 																														-v:type
 																															-s:Sampler2D
 																														-v:value
-																															-s:Mina/Textures/T_MINA_CASUAL_BaseColor_Red.PNG
+																															-s:Packages/Mina/Textures/T_MINA_CASUAL_BaseColor_Red.PNG
 																												-k:i
 																													-o:d
 																														-v:id
@@ -4356,7 +4356,7 @@ use numeric depth: false
 																														-v:type
 																															-s:Sampler2D
 																														-v:value
-																															-s:Mina/Textures/T_MINA_CASUAL_Normal.PNG
+																															-s:Packages/Mina/Textures/T_MINA_CASUAL_Normal.PNG
 																												-k:i
 																													-o:d
 																														-v:id
@@ -4364,7 +4364,7 @@ use numeric depth: false
 																														-v:type
 																															-s:Sampler2D
 																														-v:value
-																															-s:Mina/Textures/T_MINA_CASUAL_Roughness.PNG
+																															-s:Packages/Mina/Textures/T_MINA_CASUAL_Roughness.PNG
 																												-k:i
 																													-o:d
 																														-v:id
@@ -4372,12 +4372,12 @@ use numeric depth: false
 																														-v:type
 																															-s:Sampler2D
 																														-v:value
-																															-s:Mina/Textures/T_MINA_CASUAL_Metallic.PNG
+																															-s:Packages/Mina/Textures/T_MINA_CASUAL_Metallic.PNG
 																						-o:skeleton
 																							-v:entityId
 																								-i:3896553607365037680
 																						-v:meshPath
-																							-s:Mina/Mesh/SK_MINA_CASUAL_SKIRT_with_bones.FBX
+																							-s:Packages/Mina/Mesh/SK_MINA_CASUAL_SKIRT_with_bones.FBX
 																			-k:i
 																				-o:d
 																					-v:type
@@ -4439,7 +4439,7 @@ use numeric depth: false
 																														-v:type
 																															-s:Sampler2D
 																														-v:value
-																															-s:Mina/Textures/T_MINA_PERFORMANCE_BaseColor_Blue.PNG
+																															-s:Packages/Mina/Textures/T_MINA_PERFORMANCE_BaseColor_Blue.PNG
 																												-k:i
 																													-o:d
 																														-v:id
@@ -4447,7 +4447,7 @@ use numeric depth: false
 																														-v:type
 																															-s:Sampler2D
 																														-v:value
-																															-s:Mina/Textures/T_MINA_PERFORMANCE_Roughness.PNG
+																															-s:Packages/Mina/Textures/T_MINA_PERFORMANCE_Roughness.PNG
 																												-k:i
 																													-o:d
 																														-v:id
@@ -4455,7 +4455,7 @@ use numeric depth: false
 																														-v:type
 																															-s:Sampler2D
 																														-v:value
-																															-s:Mina/Textures/T_MINA_PERFORMANCE_Normal.PNG
+																															-s:Packages/Mina/Textures/T_MINA_PERFORMANCE_Normal.PNG
 																												-k:i
 																													-o:d
 																														-v:id
@@ -4463,12 +4463,12 @@ use numeric depth: false
 																														-v:type
 																															-s:Sampler2D
 																														-v:value
-																															-s:Mina/Textures/T_MINA_PERFORMANCE_Metallic.PNG
+																															-s:Packages/Mina/Textures/T_MINA_PERFORMANCE_Metallic.PNG
 																						-o:skeleton
 																							-v:entityId
 																								-i:3896553607365037680
 																						-v:meshPath
-																							-s:Mina/Mesh/SK_MINA_PERF_SKIRT_with_bones.FBX
+																							-s:Packages/Mina/Mesh/SK_MINA_PERF_SKIRT_with_bones.FBX
 																						-o:bounds
 																							-o:min
 																								-v:x
@@ -4519,12 +4519,12 @@ use numeric depth: false
 																														-v:type
 																															-s:Sampler2D
 																														-v:value
-																															-s:Mina/Textures/T_MINA_CASUAL_BaseColor_Red.PNG
+																															-s:Packages/Mina/Textures/T_MINA_CASUAL_BaseColor_Red.PNG
 																						-o:skeleton
 																							-v:entityId
 																								-i:3896553607365037680
 																						-v:meshPath
-																							-s:Mina/Mesh/SK_MINA_CASUAL_JACKET.FBX
+																							-s:Packages/Mina/Mesh/SK_MINA_CASUAL_JACKET.FBX
 																			-k:i
 																				-o:d
 																					-v:type
@@ -4586,7 +4586,7 @@ use numeric depth: false
 																														-v:type
 																															-s:Sampler2D
 																														-v:value
-																															-s:Mina/Textures/T_MINA_PERFORMANCE_BaseColor_Blue.PNG
+																															-s:Packages/Mina/Textures/T_MINA_PERFORMANCE_BaseColor_Blue.PNG
 																												-k:i
 																													-o:d
 																														-v:id
@@ -4594,7 +4594,7 @@ use numeric depth: false
 																														-v:type
 																															-s:Sampler2D
 																														-v:value
-																															-s:Mina/Textures/T_MINA_PERFORMANCE_Roughness.PNG
+																															-s:Packages/Mina/Textures/T_MINA_PERFORMANCE_Roughness.PNG
 																												-k:i
 																													-o:d
 																														-v:id
@@ -4602,7 +4602,7 @@ use numeric depth: false
 																														-v:type
 																															-s:Sampler2D
 																														-v:value
-																															-s:Mina/Textures/T_MINA_PERFORMANCE_Normal.PNG
+																															-s:Packages/Mina/Textures/T_MINA_PERFORMANCE_Normal.PNG
 																												-k:i
 																													-o:d
 																														-v:id
@@ -4610,12 +4610,12 @@ use numeric depth: false
 																														-v:type
 																															-s:Sampler2D
 																														-v:value
-																															-s:Mina/Textures/T_MINA_PERFORMANCE_Metallic.PNG
+																															-s:Packages/Mina/Textures/T_MINA_PERFORMANCE_Metallic.PNG
 																						-o:skeleton
 																							-v:entityId
 																								-i:3896553607365037680
 																						-v:meshPath
-																							-s:Mina/Mesh/SK_MINA_PERF_SHIRT.FBX
+																							-s:Packages/Mina/Mesh/SK_MINA_PERF_SHIRT.FBX
 																						-o:bounds
 																							-o:min
 																								-v:x
@@ -4666,12 +4666,12 @@ use numeric depth: false
 																														-v:type
 																															-s:Sampler2D
 																														-v:value
-																															-s:Mina/Textures/T_MINA_CASUAL_BaseColor_Blue.PNG
+																															-s:Packages/Mina/Textures/T_MINA_CASUAL_BaseColor_Blue.PNG
 																						-o:skeleton
 																							-v:entityId
 																								-i:3896553607365037680
 																						-v:meshPath
-																							-s:Mina/Mesh/SK_MINA_CASUAL_TOP.FBX
+																							-s:Packages/Mina/Mesh/SK_MINA_CASUAL_TOP.FBX
 																			-k:i
 																				-o:d
 																					-v:type
@@ -4733,7 +4733,7 @@ use numeric depth: false
 																														-v:type
 																															-s:Sampler2D
 																														-v:value
-																															-s:Mina/Textures/T_MINA_PERFORMANCE_BaseColor_Green.PNG
+																															-s:Packages/Mina/Textures/T_MINA_PERFORMANCE_BaseColor_Green.PNG
 																												-k:i
 																													-o:d
 																														-v:id
@@ -4741,7 +4741,7 @@ use numeric depth: false
 																														-v:type
 																															-s:Sampler2D
 																														-v:value
-																															-s:Mina/Textures/T_MINA_PERFORMANCE_Normal.PNG
+																															-s:Packages/Mina/Textures/T_MINA_PERFORMANCE_Normal.PNG
 																												-k:i
 																													-o:d
 																														-v:id
@@ -4749,7 +4749,7 @@ use numeric depth: false
 																														-v:type
 																															-s:Sampler2D
 																														-v:value
-																															-s:Mina/Textures/T_MINA_PERFORMANCE_Roughness.PNG
+																															-s:Packages/Mina/Textures/T_MINA_PERFORMANCE_Roughness.PNG
 																												-k:i
 																													-o:d
 																														-v:id
@@ -4757,12 +4757,12 @@ use numeric depth: false
 																														-v:type
 																															-s:Sampler2D
 																														-v:value
-																															-s:Mina/Textures/T_MINA_PERFORMANCE_Metallic.PNG
+																															-s:Packages/Mina/Textures/T_MINA_PERFORMANCE_Metallic.PNG
 																						-o:skeleton
 																							-v:entityId
 																								-i:3896553607365037680
 																						-v:meshPath
-																							-s:Mina/Mesh/SK_MINA_PERF_JACKET.FBX
+																							-s:Packages/Mina/Mesh/SK_MINA_PERF_JACKET.FBX
 																						-o:bounds
 																							-o:min
 																								-v:x
@@ -4811,12 +4811,12 @@ use numeric depth: false
 																														-v:type
 																															-s:Sampler2D
 																														-v:value
-																															-s:Mina/Textures/T_MINA_CASUAL_BaseColor_Blue.PNG
+																															-s:Packages/Mina/Textures/T_MINA_CASUAL_BaseColor_Blue.PNG
 																						-o:skeleton
 																							-v:entityId
 																								-i:3896553607365037680
 																						-v:meshPath
-																							-s:Mina/Mesh/SK_MINA_CASUAL_SHOES.FBX
+																							-s:Packages/Mina/Mesh/SK_MINA_CASUAL_SHOES.FBX
 																						-o:bounds
 																							-o:min
 																								-v:x
@@ -4893,7 +4893,7 @@ use numeric depth: false
 																														-v:type
 																															-s:Sampler2D
 																														-v:value
-																															-s:Mina/Textures/T_MINA_LINGERIE_BaseColor_Red.PNG
+																															-s:Packages/Mina/Textures/T_MINA_LINGERIE_BaseColor_Red.PNG
 																												-k:i
 																													-o:d
 																														-v:id
@@ -4901,7 +4901,7 @@ use numeric depth: false
 																														-v:type
 																															-s:Sampler2D
 																														-v:value
-																															-s:Mina/Textures/T_MINA_LINGERIE_Normal.PNG
+																															-s:Packages/Mina/Textures/T_MINA_LINGERIE_Normal.PNG
 																												-k:i
 																													-o:d
 																														-v:id
@@ -4909,7 +4909,7 @@ use numeric depth: false
 																														-v:type
 																															-s:Sampler2D
 																														-v:value
-																															-s:Mina/Textures/T_MINA_LINGERIE_Roughness.PNG
+																															-s:Packages/Mina/Textures/T_MINA_LINGERIE_Roughness.PNG
 																												-k:i
 																													-o:d
 																														-v:id
@@ -4917,12 +4917,12 @@ use numeric depth: false
 																														-v:type
 																															-s:Sampler2D
 																														-v:value
-																															-s:Mina/Textures/T_MINA_LINGERIE_Metallic.PNG
+																															-s:Packages/Mina/Textures/T_MINA_LINGERIE_Metallic.PNG
 																						-o:skeleton
 																							-v:entityId
 																								-i:3896553607365037680
 																						-v:meshPath
-																							-s:Mina/Mesh/SK_MINA_LINGERIE_PANTIES.FBX
+																							-s:Packages/Mina/Mesh/SK_MINA_LINGERIE_PANTIES.FBX
 																						-o:bounds
 																							-o:min
 																								-v:x
@@ -5010,7 +5010,7 @@ use numeric depth: false
 																														-v:type
 																															-s:Sampler2D
 																														-v:value
-																															-s:Mina/Textures/T_MINA_HEAD_BaseColor_no_eyebags.PNG
+																															-s:Packages/Mina/Textures/T_MINA_HEAD_BaseColor_no_eyebags.PNG
 																												-k:i
 																													-o:d
 																														-v:id
@@ -5018,7 +5018,7 @@ use numeric depth: false
 																														-v:type
 																															-s:Sampler2D
 																														-v:value
-																															-s:Mina/Textures/T_MINA_HEAD_NORMAL.PNG
+																															-s:Packages/Mina/Textures/T_MINA_HEAD_NORMAL.PNG
 																												-k:i
 																													-o:d
 																														-v:id
@@ -5026,7 +5026,7 @@ use numeric depth: false
 																														-v:type
 																															-s:Sampler2D
 																														-v:value
-																															-s:Mina/Textures/T_MINA_HEAD_SSS.PNG
+																															-s:Packages/Mina/Textures/T_MINA_HEAD_SSS.PNG
 																												-k:i
 																													-o:d
 																														-v:id
@@ -5034,7 +5034,7 @@ use numeric depth: false
 																														-v:type
 																															-s:Sampler2D
 																														-v:value
-																															-s:Mina/Textures/T_MINA_HEAD_detail_weight.PNG
+																															-s:Packages/Mina/Textures/T_MINA_HEAD_detail_weight.PNG
 																												-k:i
 																													-o:d
 																														-v:id
@@ -5045,7 +5045,7 @@ use numeric depth: false
 																							-v:entityId
 																								-i:3896553607365037680
 																						-v:meshPath
-																							-s:Mina/Mesh/SK_MINA_CASUAL_01_with_bones_in_skirt.FBX
+																							-s:Packages/Mina/Mesh/SK_MINA_CASUAL_01_with_bones_in_skirt.FBX
 																						-v:meshId
 																							-i:4
 																						-o:bounds
@@ -5096,12 +5096,12 @@ use numeric depth: false
 																														-v:type
 																															-s:Sampler2D
 																														-v:value
-																															-s:Mina/Textures/T_MINA_LASHES_basecolor.PNG
+																															-s:Packages/Mina/Textures/T_MINA_LASHES_basecolor.PNG
 																						-o:skeleton
 																							-v:entityId
 																								-i:3896553607365037680
 																						-v:meshPath
-																							-s:Mina/Mesh/SK_MINA_CASUAL_01_with_bones_in_skirt.FBX
+																							-s:Packages/Mina/Mesh/SK_MINA_CASUAL_01_with_bones_in_skirt.FBX
 																						-v:meshId
 																							-i:6
 																						-o:bounds
@@ -5189,7 +5189,7 @@ use numeric depth: false
 																														-v:type
 																															-s:Sampler2D
 																														-v:value
-																															-s:Mina/Textures/T_MINA_EYES_BASECOLOR_PURPLE.PNG
+																															-s:Packages/Mina/Textures/T_MINA_EYES_BASECOLOR_PURPLE.PNG
 																												-k:i
 																													-o:d
 																														-v:id
@@ -5197,7 +5197,7 @@ use numeric depth: false
 																														-v:type
 																															-s:Sampler2D
 																														-v:value
-																															-s:Mina/Textures/T_MINA_EYES_emissive.PNG
+																															-s:Packages/Mina/Textures/T_MINA_EYES_emissive.PNG
 																												-k:i
 																													-o:d
 																														-v:id
@@ -5205,12 +5205,12 @@ use numeric depth: false
 																														-v:type
 																															-s:Sampler2D
 																														-v:value
-																															-s:Mina/Textures/T_MINA_EYES_normal.PNG
+																															-s:Packages/Mina/Textures/T_MINA_EYES_normal.PNG
 																						-o:skeleton
 																							-v:entityId
 																								-i:3896553607365037680
 																						-v:meshPath
-																							-s:Mina/Mesh/SK_MINA_CASUAL_01_with_bones_in_skirt.FBX
+																							-s:Packages/Mina/Mesh/SK_MINA_CASUAL_01_with_bones_in_skirt.FBX
 																						-v:meshId
 																							-i:8
 																						-o:bounds
@@ -5284,7 +5284,7 @@ use numeric depth: false
 																																		-v:type
 																																			-s:Sampler2D
 																																		-v:value
-																																			-s:Mina/Textures/Hair/T_HAIR_WAVY_ID.PNG
+																																			-s:Packages/Mina/Textures/Hair/T_HAIR_WAVY_ID.PNG
 																																-k:i
 																																	-o:d
 																																		-v:id
@@ -5310,7 +5310,7 @@ use numeric depth: false
 																																		-v:type
 																																			-s:Sampler2D
 																																		-v:value
-																																			-s:Mina/Textures/Hair/T_HAIR_WAVY_depth.PNG
+																																			-s:Packages/Mina/Textures/Hair/T_HAIR_WAVY_depth.PNG
 																																-k:i
 																																	-o:d
 																																		-v:id
@@ -5318,7 +5318,7 @@ use numeric depth: false
 																																		-v:type
 																																			-s:Sampler2D
 																																		-v:value
-																																			-s:Mina/Textures/Hair/T_HAIR_WAVY_alpha.PNG
+																																			-s:Packages/Mina/Textures/Hair/T_HAIR_WAVY_alpha.PNG
 																																-k:i
 																																	-o:d
 																																		-v:id
@@ -5326,7 +5326,7 @@ use numeric depth: false
 																																		-v:type
 																																			-s:Sampler2D
 																																		-v:value
-																																			-s:Mina/Textures/Hair/T_HAIR_WAVY_root.PNG
+																																			-s:Packages/Mina/Textures/Hair/T_HAIR_WAVY_root.PNG
 																																-k:i
 																																	-o:d
 																																		-v:id
@@ -5334,7 +5334,7 @@ use numeric depth: false
 																																		-v:type
 																																			-s:Sampler2D
 																																		-v:value
-																																			-s:Mina/Textures/Hair/T_HAIR_WAVY_wind.PNG
+																																			-s:Packages/Mina/Textures/Hair/T_HAIR_WAVY_wind.PNG
 																																-k:i
 																																	-o:d
 																																		-v:id
@@ -5351,7 +5351,7 @@ use numeric depth: false
 																											-v:entityId
 																												-i:3896553607365037680
 																										-v:meshPath
-																											-s:Mina/Mesh/SK_MINA_HAIR.FBX
+																											-s:Packages/Mina/Mesh/SK_MINA_HAIR.FBX
 																										-o:bounds
 																											-o:min
 																												-v:x
@@ -5423,7 +5423,7 @@ use numeric depth: false
 																																		-v:type
 																																			-s:Sampler2D
 																																		-v:value
-																																			-s:Mina/Textures/T_MINA_LASHES_basecolor.PNG
+																																			-s:Packages/Mina/Textures/T_MINA_LASHES_basecolor.PNG
 																																-k:i
 																																	-o:d
 																																		-v:id
@@ -5434,7 +5434,7 @@ use numeric depth: false
 																											-v:entityId
 																												-i:3896553607365037680
 																										-v:meshPath
-																											-s:Mina/Mesh/SK_MINA_CASUAL_01_with_bones_in_skirt.FBX
+																											-s:Packages/Mina/Mesh/SK_MINA_CASUAL_01_with_bones_in_skirt.FBX
 																										-v:meshId
 																											-i:7
 																										-o:bounds
@@ -5532,7 +5532,7 @@ use numeric depth: false
 																														-v:type
 																															-s:Sampler2D
 																														-v:value
-																															-s:Mina/Textures/T_MINA_HEAD_BaseColor_no_eyebags.PNG
+																															-s:Packages/Mina/Textures/T_MINA_HEAD_BaseColor_no_eyebags.PNG
 																												-k:i
 																													-o:d
 																														-v:id
@@ -5540,7 +5540,7 @@ use numeric depth: false
 																														-v:type
 																															-s:Sampler2D
 																														-v:value
-																															-s:Mina/Textures/T_MINA_HEAD_NORMAL.PNG
+																															-s:Packages/Mina/Textures/T_MINA_HEAD_NORMAL.PNG
 																												-k:i
 																													-o:d
 																														-v:id
@@ -5548,7 +5548,7 @@ use numeric depth: false
 																														-v:type
 																															-s:Sampler2D
 																														-v:value
-																															-s:Mina/Textures/T_MINA_HEAD_SSS.PNG
+																															-s:Packages/Mina/Textures/T_MINA_HEAD_SSS.PNG
 																												-k:i
 																													-o:d
 																														-v:id
@@ -5556,7 +5556,7 @@ use numeric depth: false
 																														-v:type
 																															-s:Sampler2D
 																														-v:value
-																															-s:Mina/Textures/T_MINA_HEAD_detail_weight.PNG
+																															-s:Packages/Mina/Textures/T_MINA_HEAD_detail_weight.PNG
 																												-k:i
 																													-o:d
 																														-v:id
@@ -5567,7 +5567,7 @@ use numeric depth: false
 																							-v:entityId
 																								-i:3896553607365037680
 																						-v:meshPath
-																							-s:Mina/Mesh/SK_MINA_CASUAL_01_with_bones_in_skirt.FBX
+																							-s:Packages/Mina/Mesh/SK_MINA_CASUAL_01_with_bones_in_skirt.FBX
 																						-v:meshId
 																							-i:4
 																						-o:bounds
@@ -5618,12 +5618,12 @@ use numeric depth: false
 																														-v:type
 																															-s:Sampler2D
 																														-v:value
-																															-s:Mina/Textures/T_MINA_LASHES_basecolor.PNG
+																															-s:Packages/Mina/Textures/T_MINA_LASHES_basecolor.PNG
 																						-o:skeleton
 																							-v:entityId
 																								-i:3896553607365037680
 																						-v:meshPath
-																							-s:Mina/Mesh/SK_MINA_CASUAL_01_with_bones_in_skirt.FBX
+																							-s:Packages/Mina/Mesh/SK_MINA_CASUAL_01_with_bones_in_skirt.FBX
 																						-v:meshId
 																							-i:6
 																						-o:bounds
@@ -5711,7 +5711,7 @@ use numeric depth: false
 																														-v:type
 																															-s:Sampler2D
 																														-v:value
-																															-s:Mina/Textures/T_MINA_EYES_BASECOLOR_PURPLE.PNG
+																															-s:Packages/Mina/Textures/T_MINA_EYES_BASECOLOR_PURPLE.PNG
 																												-k:i
 																													-o:d
 																														-v:id
@@ -5719,7 +5719,7 @@ use numeric depth: false
 																														-v:type
 																															-s:Sampler2D
 																														-v:value
-																															-s:Mina/Textures/T_MINA_EYES_emissive.PNG
+																															-s:Packages/Mina/Textures/T_MINA_EYES_emissive.PNG
 																												-k:i
 																													-o:d
 																														-v:id
@@ -5727,12 +5727,12 @@ use numeric depth: false
 																														-v:type
 																															-s:Sampler2D
 																														-v:value
-																															-s:Mina/Textures/T_MINA_EYES_normal.PNG
+																															-s:Packages/Mina/Textures/T_MINA_EYES_normal.PNG
 																						-o:skeleton
 																							-v:entityId
 																								-i:3896553607365037680
 																						-v:meshPath
-																							-s:Mina/Mesh/SK_MINA_CASUAL_01_with_bones_in_skirt.FBX
+																							-s:Packages/Mina/Mesh/SK_MINA_CASUAL_01_with_bones_in_skirt.FBX
 																						-v:meshId
 																							-i:8
 																						-o:bounds
@@ -5806,7 +5806,7 @@ use numeric depth: false
 																																		-v:type
 																																			-s:Sampler2D
 																																		-v:value
-																																			-s:Mina/Textures/Hair/T_HAIR_WAVY_ID.PNG
+																																			-s:Packages/Mina/Textures/Hair/T_HAIR_WAVY_ID.PNG
 																																-k:i
 																																	-o:d
 																																		-v:id
@@ -5832,7 +5832,7 @@ use numeric depth: false
 																																		-v:type
 																																			-s:Sampler2D
 																																		-v:value
-																																			-s:Mina/Textures/Hair/T_HAIR_WAVY_depth.PNG
+																																			-s:Packages/Mina/Textures/Hair/T_HAIR_WAVY_depth.PNG
 																																-k:i
 																																	-o:d
 																																		-v:id
@@ -5840,7 +5840,7 @@ use numeric depth: false
 																																		-v:type
 																																			-s:Sampler2D
 																																		-v:value
-																																			-s:Mina/Textures/Hair/T_HAIR_WAVY_alpha.PNG
+																																			-s:Packages/Mina/Textures/Hair/T_HAIR_WAVY_alpha.PNG
 																																-k:i
 																																	-o:d
 																																		-v:id
@@ -5848,7 +5848,7 @@ use numeric depth: false
 																																		-v:type
 																																			-s:Sampler2D
 																																		-v:value
-																																			-s:Mina/Textures/Hair/T_HAIR_WAVY_root.PNG
+																																			-s:Packages/Mina/Textures/Hair/T_HAIR_WAVY_root.PNG
 																																-k:i
 																																	-o:d
 																																		-v:id
@@ -5856,7 +5856,7 @@ use numeric depth: false
 																																		-v:type
 																																			-s:Sampler2D
 																																		-v:value
-																																			-s:Mina/Textures/Hair/T_HAIR_WAVY_wind.PNG
+																																			-s:Packages/Mina/Textures/Hair/T_HAIR_WAVY_wind.PNG
 																																-k:i
 																																	-o:d
 																																		-v:id
@@ -5873,7 +5873,7 @@ use numeric depth: false
 																											-v:entityId
 																												-i:3896553607365037680
 																										-v:meshPath
-																											-s:Mina/Mesh/SK_MINA_HAIR.FBX
+																											-s:Packages/Mina/Mesh/SK_MINA_HAIR.FBX
 																										-o:bounds
 																											-o:min
 																												-v:x
@@ -5945,7 +5945,7 @@ use numeric depth: false
 																																		-v:type
 																																			-s:Sampler2D
 																																		-v:value
-																																			-s:Mina/Textures/T_MINA_LASHES_basecolor.PNG
+																																			-s:Packages/Mina/Textures/T_MINA_LASHES_basecolor.PNG
 																																-k:i
 																																	-o:d
 																																		-v:id
@@ -5956,7 +5956,7 @@ use numeric depth: false
 																											-v:entityId
 																												-i:3896553607365037680
 																										-v:meshPath
-																											-s:Mina/Mesh/SK_MINA_CASUAL_01_with_bones_in_skirt.FBX
+																											-s:Packages/Mina/Mesh/SK_MINA_CASUAL_01_with_bones_in_skirt.FBX
 																										-v:meshId
 																											-i:7
 																										-o:bounds

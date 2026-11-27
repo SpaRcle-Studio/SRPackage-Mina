@@ -9,7 +9,7 @@ use tabs: true
 				4-s:Humanoid
 			3-o:skeleton
 				4-v:meshPath
-					5-s:Mina/Mesh/SK_MINA_CASUAL_01_with_bones_in_skirt.FBX
+					5-s:Packages/Mina/Mesh/SK_MINA_CASUAL_01_with_bones_in_skirt.FBX
 			3-o:worldSettings
 				4-o:rotationOffset
 					5-v:x

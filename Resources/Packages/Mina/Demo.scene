@@ -295,7 +295,7 @@ use numeric depth: false
 					-v:name
 						-s:Mina
 					-v:prefab
-						-s:Mina/Mina.prefab
+						-s:Packages/Mina/Mina.prefab
 					-o:transform
 						-v:type
 							-s:Transform3D
