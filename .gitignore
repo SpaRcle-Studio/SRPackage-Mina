@@ -2,3 +2,4 @@
 /Resources/Samples/*.dll
 /Resources/Samples/*.pdb
 /Resources/CMakeLists.txt
+/Resources/as.predefined

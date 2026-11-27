@@ -7,3 +7,7 @@ use tabs: true
 		2-o:ptr
 			3-v:projectName
 				4-s:MinaPackage
+			3-a:packages
+				4-k:i
+					5-v:d
+						6-s:Animations Collection

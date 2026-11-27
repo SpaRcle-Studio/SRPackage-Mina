@@ -308,7 +308,7 @@ use numeric depth: false
 											-v:entityId
 												-i:3896553607365037680
 										-v:graph
-											-s:Samples/MechanicGirl/Animations/girl.animator
+											-s:AnimationsCollection/Humanoid/Locomotion.animator
 							-k:i
 								-o:d
 									-v:type
