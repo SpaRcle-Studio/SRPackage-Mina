@@ -33,7 +33,7 @@ use numeric depth: false
 									-s:WalkSpeed
 								-o:second
 									-v:typeInfo
-										-s:Arithmetic.float
+										-s:float
 									-v:float
 										-f:4
 							-k:item
@@ -41,7 +41,7 @@ use numeric depth: false
 									-s:Camera
 								-o:second
 									-v:typeInfo
-										-s:Object.EntityRefDynamic
+										-s:EntityRefDynamic
 									-v:entityId
 										-i:2753408034928960442
 									-v:typeName
@@ -51,7 +51,7 @@ use numeric depth: false
 									-s:RunSpeed
 								-o:second
 									-v:typeInfo
-										-s:Arithmetic.float
+										-s:float
 									-v:float
 										-f:10
 							-k:item
@@ -59,7 +59,7 @@ use numeric depth: false
 									-s:Animator
 								-o:second
 									-v:typeInfo
-										-s:Object.EntityRefDynamic
+										-s:EntityRefDynamic
 									-v:entityId
 										-i:2728983338819295542
 									-v:typeName
@@ -69,7 +69,7 @@ use numeric depth: false
 									-s:HeadModel
 								-o:second
 									-v:typeInfo
-										-s:Object.EntityRefDynamic
+										-s:EntityRefDynamic
 									-v:entityId
 										-i:4579206177432667074
 									-v:typeName
@@ -79,7 +79,7 @@ use numeric depth: false
 									-s:HeadBone
 								-o:second
 									-v:typeInfo
-										-s:Object.EntityRefDynamic
+										-s:EntityRefDynamic
 									-v:entityId
 										-i:3356939139553098066
 									-v:typeName
@@ -89,7 +89,7 @@ use numeric depth: false
 									-s:Body
 								-o:second
 									-v:typeInfo
-										-s:Object.EntityRefDynamic
+										-s:EntityRefDynamic
 									-v:entityId
 										-i:2578161611364223560
 									-v:typeName
@@ -123,128 +123,75 @@ use numeric depth: false
 						-o:data
 							-o:camera
 								-v:type
-									-s:Container.EntityRef[[Object.GameObject]]
+									-s:EntityRef<GameObject>
 								-v:scriptType
 									-s:EntityRef<GameObject>
 								-v:entityId
 									-i:2753408034928960442
 							-o:body
 								-v:type
-									-s:Container.EntityRef[[Object.GameObject]]
+									-s:EntityRef<GameObject>
 								-v:scriptType
 									-s:EntityRef<GameObject>
 								-v:entityId
 									-i:2578161611364223560
 							-o:headModel
 								-v:type
-									-s:Container.EntityRef[[Object.GameObject]]
+									-s:EntityRef<GameObject>
 								-v:scriptType
 									-s:EntityRef<GameObject>
 								-v:entityId
 									-i:4579206177432667074
 							-o:headBone
 								-v:type
-									-s:Container.EntityRef[[Object.GameObject]]
+									-s:EntityRef<GameObject>
 								-v:scriptType
 									-s:EntityRef<GameObject>
 								-v:entityId
 									-i:3356939139553098066
-							-o:walkSpeed
-								-v:type
-									-s:Arithmetic.float
-								-v:scriptType
-									-s:float
-								-v:value
-									-f:4
-							-o:runSpeed
-								-v:type
-									-s:Arithmetic.float
-								-v:scriptType
-									-s:float
-								-v:value
-									-f:10
-							-o:jumpSpeed
-								-v:type
-									-s:Arithmetic.float
-								-v:scriptType
-									-s:float
-								-v:value
-									-f:5
-							-o:mouseSensitivity
-								-v:type
-									-s:Arithmetic.float
-								-v:scriptType
-									-s:float
-								-v:value
-									-f:0.1
 							-o:cameraFollowSpeed
 								-v:type
-									-s:Arithmetic.float
+									-s:float
 								-v:scriptType
 									-s:float
 								-v:value
 									-f:0.1
-							-o:skinWidth
-								-v:type
-									-s:Arithmetic.float
-								-v:scriptType
-									-s:float
-								-v:value
-									-f:0.01
-							-o:rotationSpeed
-								-v:type
-									-s:Arithmetic.float
-								-v:scriptType
-									-s:float
-								-v:value
-									-f:5
-							-o:onlyPlayMode
-								-v:type
-									-s:Arithmetic.bool
-								-v:scriptType
-									-s:bool
-								-v:value
-									-b:false
 							-o:m_cursorLock
 								-v:type
-									-s:Object.CursorLock
+									-s:CursorLock
 								-v:scriptType
 									-s:CursorLock
-							-o:m_verticalVelocity
-								-v:type
-									-s:Arithmetic.float
-								-v:scriptType
-									-s:float
-								-v:value
-									-f:0
-							-o:m_cameraPitch
-								-v:type
-									-s:Arithmetic.float
-								-v:scriptType
-									-s:float
-								-v:value
-									-f:0
-							-o:m_cameraYaw
-								-v:type
-									-s:Arithmetic.float
-								-v:scriptType
-									-s:float
-								-v:value
-									-f:0
-							-o:m_bodyYawTarget
-								-v:type
-									-s:Arithmetic.float
-								-v:scriptType
-									-s:float
-								-v:value
-									-f:0
-							-o:gravity
-								-v:type
-									-s:Arithmetic.float
-								-v:scriptType
-									-s:float
-								-v:value
-									-f:9.81
+			-k:i
+				-o:d
+					-v:type
+						-s:FluxComponent
+					-o:ptr
+						-v:entityId
+							-i:3488068205203370104
+						-o:graph
+							-v:id
+								-s:Engine/Flux/TerrainMining.flux
+						-a:variables
+							-k:item
+								-v:first
+									-s:RaySource
+								-o:second
+									-v:typeInfo
+										-s:EntityRefDynamic
+									-v:entityId
+										-i:2753408034928960442
+									-v:typeName
+										-s:GameObject
+							-k:item
+								-v:first
+									-s:MineSphere
+								-o:second
+									-v:typeInfo
+										-s:EntityRefDynamic
+									-v:entityId
+										-i:3203643877142540040
+									-v:typeName
+										-s:GameObject
 		-v:name
 			-s:Mina
 		-a:children
@@ -6008,6 +5955,75 @@ use numeric depth: false
 														-f:2
 													-v:z
 														-f:2
+						-o:transform
+							-v:type
+								-s:Transform3D
+							-o:ptr
+			-k:i
+				-o:d
+					-v:type
+						-s:GameObject
+					-o:ptr
+						-v:entityId
+							-i:3203643877142540040
+						-a:components
+							-k:i
+								-o:d
+									-v:type
+										-s:Mesh3D
+									-o:ptr
+										-v:entityId
+											-i:3938797107678757054
+										-o:material
+											-v:type
+												-s:UniqueMaterial
+											-o:ptr
+												-o:data
+													-v:type
+														-s:MaterialData
+													-o:ptr
+														-a:shaderDefines
+															-k:item
+																-v:first
+																	-s:HAS_ALPHA
+																-v:second
+																	-s:
+														-o:defaultShader
+															-v:shaderPath
+																-s:Engine/Shaders/standard.srsl
+															-a:uniforms
+																-k:i
+																	-o:d
+																		-v:id
+																			-s:color
+																		-v:type
+																			-s:Vec4
+																		-o:value
+																			-v:x
+																				-f:1
+																			-v:y
+																				-f:0.3
+																			-v:z
+																				-f:0.3
+																			-v:w
+																				-f:0.5
+															-a:samplers
+																-k:i
+																	-o:d
+																		-v:id
+																			-s:diffuse
+																		-v:type
+																			-s:Sampler2D
+										-v:castShadows
+											-b:false
+										-v:meshPath
+											-s:Engine/Models/sphere.obj
+						-v:name
+							-s:Sphere
+						-v:isEnabled
+							-b:false
+						-v:layer
+							-s:Transparent
 						-o:transform
 							-v:type
 								-s:Transform3D
