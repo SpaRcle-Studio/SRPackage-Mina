@@ -309,6 +309,31 @@ use numeric depth: false
 							-o:translation
 								-v:z
 									-f:4.86159
+					-a:prefabOverrides
+						-k:override
+							-v:targetId
+								-i:2575667240282636620
+							-a:propertyPath
+								-k:property
+									-v:property
+										-s:isEnabled
+							-o:value
+								-v:typeInfo
+									-s:bool
+								-v:bool
+									-b:false
+						-k:override
+							-v:targetId
+								-i:3728434003267205717
+							-a:propertyPath
+								-k:property
+									-v:property
+										-s:isEnabled
+							-o:value
+								-v:typeInfo
+									-s:bool
+								-v:bool
+									-b:true
 		-k:i
 			-o:d
 				-v:type
