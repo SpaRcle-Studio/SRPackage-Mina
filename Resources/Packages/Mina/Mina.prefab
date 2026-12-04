@@ -25,7 +25,9 @@ use numeric depth: false
 						-v:isEnabled
 							-b:false
 						-o:graph
-							-v:id
+							-v:mode
+								-s:File
+							-v:path
 								-s:Engine/Flux/PlayerController.flux
 						-a:variables
 							-k:item
@@ -169,7 +171,9 @@ use numeric depth: false
 						-v:entityId
 							-i:3488068205203370104
 						-o:graph
-							-v:id
+							-v:mode
+								-s:File
+							-v:path
 								-s:Engine/Flux/TerrainMining.flux
 						-a:variables
 							-k:item
